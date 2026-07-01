@@ -75,6 +75,3 @@ A real-world **Data Analytics Portfolio Project** using **Power BI, Power Query,
 **Kanishka Aggarwal**
 
 Aspiring Data Analyst | SQL | Power BI | Excel
-Kanishka Aggarwal
-
-Aspiring Data Analyst | Power BI | SQL | Excel | Data Visualization | Business Intelligence
